@@ -300,6 +300,23 @@ NOT because a plateau was found here - this is an honest difference from
 that source's own stated reasoning, flagged explicitly so a future
 maintainer does not assume this 90 was derived the same way.
 
+CORRECTED 2026-11-04 (precision pass across this codebase's non-English
+KEYWORDS additions, prompted directly by this module's own LIVE TEST RESULT
+above, which documents that "kibernetinio saugumo" ("cybersecurity") alone
+produced 2 of the 7 documented hits (a cybersecurity-risk/business-
+continuity review, a cybersecurity audit) PLUS the one explicitly-flagged
+false positive (matching the organisation name "Nacionalinis kibernetinio
+saugumo centras"/National Cybersecurity Centre, not a product mention) -
+i.e. 3 of this source's 7 "hits" were bare-cybersecurity noise, not product
+fits): removed "kibernetinio saugumo" (bare "cybersecurity") and
+"antivirusin" (bare antivirus stem, matched nothing in the 60-day sample
+but removed preventively for the same reason), neither a specific
+DriveLock/idgard product/feature category, the same bare-buzzword pattern
+the shared base KEYWORDS list deliberately avoids. The two genuine
+SIEM/vulnerability-management hits (shared-services centre, water utility)
+matched on the base list's own "SIEM/SOC"/"Vulnerability Management"
+entries, not on anything removed here, and are unaffected.
+
 Known limitations (live-verified, not inferred):
 - "Rinkos konsultacija" (PMC/market-consultation) rows are explicitly out of
   scope (see above) - a real, accepted scope limitation, not a bug.
@@ -385,8 +402,14 @@ MAX_PAGES_PER_DAY = 25  # safety net - busiest live-observed weekday during this
 KEYWORDS = [
     "DriveLock", "idgard", "BitLocker", "Sealed Cloud", "HYPERSECURE",
     "Endpoint Security", "Datenräume", "Wechseldatenträger",
-    "virtueller Datenraum", "Festplattenverschlüsselung", "IGEL", "IGEL OS",
-    "Managed File Transfer", "ESET Endpoint", "SIEM/SOC", "File Share",
+    # Task #115 (2026-12-08): bare "IGEL" entfernt (war hier zusaetzlich zu
+    # "IGEL OS" vorhanden) - "Igel" ist auch das deutsche Wort fuer das Tier
+    # und matcht als vollstaendiges Wort in fachfremden Ausschreibungen (live
+    # bestaetigt: LSA-115332720, Magdeburg Fliesenarbeiten, gefunden ueber
+    # genau den Suchbegriff "IGEL"). Siehe fetch_new_notices.py (Task #114)
+    # fuer die vollstaendige Begruendung inkl. TED-API-Testzahlen.
+    "virtueller Datenraum", "Festplattenverschlüsselung", "IGEL OS",
+    "Managed File Transfer", "Enterprise File Sync and Share", "ESET Endpoint", "SIEM/SOC", "File Share",
     "Virtual Data Room", "Removable Media Control", "Full Disk Encryption",
     "Secure File Transfer", "Secure File Exchange", "Application Control",
     "BitLocker Management", "USB Control", "USB-Kontrolle",
@@ -426,12 +449,45 @@ KEYWORDS = [
     "keičiamųjų laikmenų kontrolė", "USB kontrolė", "USB įrenginių kontrolė",
     "galinio taško sauga", "galutinio taško sauga", "galinio įrenginio apsauga",
     "programų valdymo kontrolė", "programų leidimų kontrolė",
-    "kibernetinio saugumo", "informacijos saugumo valdymo sistema",
+    "informacijos saugumo valdymo sistema",
     "skaitmeninis suverenitetas", "duomenų suverenitetas",
     "duomenų rezidavimas", "duomenų rezidencija",
     "saugumo sąmoningumo mokymai", "saugumo sąmoningumas",
     "slaptažodžių valdymo", "slaptažodžių saugojimo",
-    "antivirusin",
+    # Task #93 (2026-12-02): Wettbewerber-Produktnamen aus dem Frontend-
+    # Scoring-Profil "Wettbewerber" (keyword_api.php) ergaenzt - bisher
+    # fetch-seitig komplett ungefiltert, d.h. eine Ausschreibung, die NUR
+    # einen Konkurrenzbegriff (z.B. "Ivanti") und keinen unserer eigenen
+    # DriveLock/idgard-Begriffe enthaelt, wurde nie abgeholt und konnte vom
+    # Scoring-Profil deshalb auch nie markiert werden (konkret beobachtet:
+    # TED-Notiz 730151-2026, Koeln, Ivanti-Rahmenvertrag). ACHTUNG: "Box",
+    # "SharePoint", "OneDrive", "Dropbox", "Nextcloud", "ownCloud" sind auch
+    # mit Wortgrenzen (\b) als Allgemeinbegriffe riskanter als die anderen,
+    # eindeutigen Produktnamen hier - noch nicht einzeln live gegen diese
+    # Quelle getestet, im Zweifel Treffer mit diesen Begriffen beim
+    # Review kritischer pruefen.
+    "Microsoft Intune", "Microsoft Defender",
+    "Sophos",
+    "Trellix",
+    "Ivanti",
+    "Lumension",
+    "Netwrix Endpoint Protector",
+    "CoSoSys",
+    "itWatch",
+    "Raynet",
+    "WinMagic",
+    "BitTruster",
+    "MagicSword",
+    "ThreatLocker",
+    "Proofpoint",
+    "Rapid7",
+    "FTAPI",
+    "DRACOON",
+    "OneDrive",
+    "ownCloud",
+    "Nextcloud",
+    "Citrix ShareFile",
+    "Tresorit",
 ]
 KEYWORD_PATTERN = re.compile(r"\b(?:" + "|".join(re.escape(k) for k in KEYWORDS) + r")\b", re.IGNORECASE)
 
