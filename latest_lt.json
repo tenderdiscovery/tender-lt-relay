@@ -1,37 +1,5 @@
 [
   {
-    "publicationNumber": "LT-9738013",
-    "title": "PĮ IVANTI DUOMENŲ BAZĖS PRIEŽIŪROS KONSULTACIJOS SUPAPRASTINTO MAŽOS VERTĖS PIRKIMAS (SKELBIAMA APKLAUSA)",
-    "buyerName": "LK LIETUVOS DIDŽIOJO ETMONO KRISTUPO RADVILOS PERKŪNO RYŠIŲ IR INFORMACINIŲ SISTEMŲ BATALIONAS",
-    "country": "LTU",
-    "publicationDate": "2026-09-22",
-    "deadline": "2026-09-28",
-    "noticeType": "lt-cft",
-    "procedureType": "Atviras konkursas",
-    "cpvCodes": [
-      "50324100"
-    ],
-    "estimatedValue": 17892.0,
-    "currency": "EUR",
-    "description": "PĮ IVANTI DUOMENŲ BAZĖS PRIEŽIŪROS KONSULTACIJOS SUPAPRASTINTO MAŽOS VERTĖS PIRKIMAS (SKELBIAMA APKLAUSA)",
-    "originalUrl": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=9738013",
-    "lotName": null,
-    "awardedTo": null,
-    "documentsUrl": "https://viesiejipirkimai.lt/epps/cft/downloadNoticeForAdvSearch.do?resourceId=9738013",
-    "contractDurationMonths": 3,
-    "buyerEmail": "aidas.bernotas@mil.lt",
-    "buyerLegalType": null,
-    "buyerActivity": "c. Gynyba",
-    "contractFolderId": "1002/2532/2613064",
-    "internalId": "9738013",
-    "procedureCode": "Atviras konkursas",
-    "accelerated": null,
-    "performanceLocation": null,
-    "source": "viesiejipirkimai.lt",
-    "correctionKey": "9738013",
-    "isCorrectionHint": false
-  },
-  {
     "publicationNumber": "LT-9769635",
     "title": "Slaptažodžių valdymo programinė įranga",
     "buyerName": "VšĮ Lietuvos nacionalinis radijas ir televizija (PV)",
