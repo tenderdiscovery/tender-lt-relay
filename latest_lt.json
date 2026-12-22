@@ -1,37 +1,5 @@
 [
   {
-    "publicationNumber": "LT-9769635",
-    "title": "Slaptažodžių valdymo programinė įranga",
-    "buyerName": "VšĮ Lietuvos nacionalinis radijas ir televizija (PV)",
-    "country": "LTU",
-    "publicationDate": "2026-09-23",
-    "deadline": "2026-10-15",
-    "noticeType": "lt-cft",
-    "procedureType": "Atviras konkursas",
-    "cpvCodes": [
-      "48730000"
-    ],
-    "estimatedValue": null,
-    "currency": null,
-    "description": "Perkančioji organizacija, siekdama atitikti kibernetinio saugumo reikalavimus ir užtikrinti saugų darbuotojų prisijungimo duomenų valdymą, planuoja įsigyti slaptažodžių valdymo programinės įrangos licencijas.",
-    "originalUrl": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=9769635",
-    "lotName": null,
-    "awardedTo": null,
-    "documentsUrl": "https://viesiejipirkimai.lt/epps/cft/downloadNoticeForAdvSearch.do?resourceId=9769635",
-    "contractDurationMonths": 13,
-    "buyerEmail": "marius.dickus@lrt.lt",
-    "buyerLegalType": null,
-    "buyerActivity": "f. Iš dalies valstybės finansuojama organizacija",
-    "contractFolderId": "1002/2397/4299593",
-    "internalId": "9769635",
-    "procedureCode": "Atviras konkursas",
-    "accelerated": null,
-    "performanceLocation": null,
-    "source": "viesiejipirkimai.lt",
-    "correctionKey": "9769635",
-    "isCorrectionHint": false
-  },
-  {
     "publicationNumber": "LT-9867133",
     "title": "Apsaugos programinės įrangos licencijų atnaujinimas",
     "buyerName": "Lietuvos kariuomenės Kibernetinės Gynybos valdybos vadovybė",
