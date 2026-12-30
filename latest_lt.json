@@ -1,37 +1,5 @@
 [
   {
-    "publicationNumber": "LT-9867133",
-    "title": "Apsaugos programinės įrangos licencijų atnaujinimas",
-    "buyerName": "Lietuvos kariuomenės Kibernetinės Gynybos valdybos vadovybė",
-    "country": "LTU",
-    "publicationDate": "2026-10-01",
-    "deadline": "2026-10-15",
-    "noticeType": "lt-cft",
-    "procedureType": "Atviras konkursas",
-    "cpvCodes": [
-      "48760000"
-    ],
-    "estimatedValue": 69983.47,
-    "currency": "EUR",
-    "description": "Programinės įrangos Trellix licencijų atnaujinimas",
-    "originalUrl": "https://viesiejipirkimai.lt/epps/cft/prepareViewCfTWS.do?resourceId=9867133",
-    "lotName": null,
-    "awardedTo": null,
-    "documentsUrl": "https://viesiejipirkimai.lt/epps/cft/downloadNoticeForAdvSearch.do?resourceId=9867133",
-    "contractDurationMonths": 12,
-    "buyerEmail": "vaidotas.simkonis@mil.lt",
-    "buyerLegalType": null,
-    "buyerActivity": "c. Gynyba",
-    "contractFolderId": "1002/4523/4714403",
-    "internalId": "9867133",
-    "procedureCode": "Atviras konkursas",
-    "accelerated": null,
-    "performanceLocation": null,
-    "source": "viesiejipirkimai.lt",
-    "correctionKey": "9867133",
-    "isCorrectionHint": false
-  },
-  {
     "publicationNumber": "LT-10030683",
     "title": "Centralizuoto slaptažodžių saugojimo sprendimo paslaugos",
     "buyerName": "Lietuvos Respublikos aplinkos ministerija",
